@@ -1,0 +1,410 @@
+2026-04-13 16:38:03,752 [INFO] main: Starting EtherNet/IP Simulator
+2026-04-13 16:38:04,500 [DEBUG] asyncio: Using proactor: _IocpProactor
+2026-04-13 16:38:04,635 [INFO] app.api.rest_api: REST API started on http://0.0.0.0:8080/docs
+2026-04-13 16:38:06,734 [DEBUG] asyncio: Using proactor: IocpProactor
+2026-04-13 16:38:09,056 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-13 16:38:09,061 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-13 16:38:09,062 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-13 16:38:09,063 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-13 16:38:09,080 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x64: DeviceObject
+2026-04-13 16:38:09,095 [INFO] app.core.device_manager: Added device 'CustomSensor_1' (custom)
+2026-04-13 16:38:09,154 [INFO] app.ui.main_window: Loaded 1 saved device(s)
+2026-04-13 16:38:10,899 [DEBUG] qasync._windows._EventPoller: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2026-04-13 16:38:10,929 [DEBUG] qasync._windows._EventWorker: Thread started
+2026-04-13 16:38:53,978 [INFO] app.core.device_manager: Removed device 'CustomSensor_1'
+2026-04-13 16:39:24,762 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-13 16:39:24,771 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-13 16:39:24,775 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-13 16:39:24,784 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-13 16:39:24,792 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x71: DeviceObject
+2026-04-13 16:39:24,805 [INFO] app.core.device_manager: Added device 'Encoder_1' (encoder)
+2026-04-13 16:39:24,812 [INFO] app.core.config_manager: Saved device config: configs\Encoder_1.json
+2026-04-13 16:39:24,839 [INFO] app.ui.main_window: Device 'Encoder_1' added
+2026-04-13 16:39:41,710 [ERROR] app.devices.base_device: Failed to bind 192.168.1.100:44818 – [Errno 10049] error while attempting to bind on address ('192.168.1.100', 44818): the requested address is not valid in its context
+2026-04-13 16:40:06,597 [INFO] app.core.device_manager: Removed device 'Encoder_1'
+2026-04-13 16:40:06,612 [INFO] app.core.config_manager: Deleted device config: configs\Encoder_1.json
+2026-04-13 16:40:13,762 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-13 16:40:13,767 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-13 16:40:13,768 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-13 16:40:13,770 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-13 16:40:13,771 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x70: DeviceObject
+2026-04-13 16:40:13,772 [INFO] app.core.device_manager: Added device 'Motor_Drive_VFD_1' (motor)
+2026-04-13 16:40:13,774 [INFO] app.core.config_manager: Saved device config: configs\Motor_Drive_VFD_1.json
+2026-04-13 16:40:13,787 [INFO] app.ui.main_window: Device 'Motor_Drive_VFD_1' added
+2026-04-13 16:40:21,280 [ERROR] app.devices.base_device: Failed to bind 192.168.1.100:44818 – [Errno 10049] error while attempting to bind on address ('192.168.1.100', 44818): the requested address is not valid in its context
+2026-04-13 16:40:29,891 [WARNING] app.devices.base_device: Fault injected: disconnect on 'Motor_Drive_VFD_1'
+2026-04-13 16:40:57,750 [ERROR] app.devices.base_device: Failed to bind 192.168.1.100:44818 – [Errno 10049] error while attempting to bind on address ('192.168.1.100', 44818): the requested address is not valid in its context
+2026-04-13 16:41:02,745 [INFO] app.core.device_manager: Removed device 'Motor_Drive_VFD_1'
+2026-04-13 16:41:02,758 [INFO] app.core.config_manager: Deleted device config: configs\Motor_Drive_VFD_1.json
+2026-04-13 16:42:07,102 [DEBUG] qasync._windows._EventPoller: Stopping worker thread...
+2026-04-13 16:42:07,105 [DEBUG] qasync._windows._EventWorker: Exiting thread
+2026-04-13 16:42:07,108 [DEBUG] qasync._windows._IocpProactor: Closing
+2026-04-13 16:42:43,169 [INFO] main: Starting EtherNet/IP Simulator
+2026-04-13 16:42:43,226 [DEBUG] asyncio: Using proactor: _IocpProactor
+2026-04-13 16:42:43,360 [INFO] app.api.rest_api: REST API started on http://0.0.0.0:8080/docs
+2026-04-13 16:42:44,547 [DEBUG] asyncio: Using proactor: IocpProactor
+2026-04-13 16:42:45,942 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-13 16:42:45,946 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-13 16:42:45,961 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-13 16:42:45,965 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-13 16:42:45,966 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x64: DeviceObject
+2026-04-13 16:42:45,967 [INFO] app.core.device_manager: Added device 'CustomSensor_1' (custom)
+2026-04-13 16:42:46,025 [INFO] app.ui.main_window: Loaded 1 saved device(s)
+2026-04-13 16:42:46,077 [DEBUG] qasync._windows._EventPoller: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2026-04-13 16:42:46,102 [DEBUG] qasync._windows._EventWorker: Thread started
+2026-04-13 16:43:26,133 [INFO] app.core.device_manager: Removed device 'CustomSensor_1'
+2026-04-13 16:43:33,368 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-13 16:43:33,384 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-13 16:43:33,392 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-13 16:43:33,400 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-13 16:43:33,405 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x70: DeviceObject
+2026-04-13 16:43:33,408 [INFO] app.core.device_manager: Added device 'Motor_Drive_VFD_1' (motor)
+2026-04-13 16:43:33,411 [INFO] app.core.config_manager: Saved device config: configs\Motor_Drive_VFD_1.json
+2026-04-13 16:43:33,426 [INFO] app.ui.main_window: Device 'Motor_Drive_VFD_1' added
+2026-04-13 16:43:35,965 [INFO] app.protocol.explicit: Explicit server listening on 10.36.16.226:44818
+2026-04-13 16:43:35,970 [INFO] app.devices.base_device: Device 'Motor_Drive_VFD_1' started on 10.36.16.226:44818
+2026-04-13 16:43:46,305 [WARNING] app.devices.base_device: Fault injected: disconnect on 'Motor_Drive_VFD_1'
+2026-04-13 16:50:17,642 [INFO] app.core.config_manager: Saved device config: configs\Motor_Drive_VFD_1.json
+2026-04-14 13:27:49,774 [DEBUG] qasync._windows._EventPoller: Stopping worker thread...
+2026-04-14 13:27:49,789 [DEBUG] qasync._windows._EventWorker: Exiting thread
+2026-04-14 13:27:49,851 [DEBUG] qasync._windows._IocpProactor: Closing
+2026-04-14 13:27:55,088 [INFO] main: Starting EtherNet/IP Simulator
+2026-04-14 13:27:55,141 [DEBUG] asyncio: Using proactor: _IocpProactor
+2026-04-14 13:27:55,248 [INFO] app.api.rest_api: REST API started on http://0.0.0.0:8080/docs
+2026-04-14 13:27:56,753 [DEBUG] asyncio: Using proactor: IocpProactor
+2026-04-14 13:27:58,200 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-14 13:27:58,201 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-14 13:27:58,209 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-14 13:27:58,211 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-14 13:27:58,213 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x64: DeviceObject
+2026-04-14 13:27:58,214 [INFO] app.core.device_manager: Added device 'CustomSensor_1' (custom)
+2026-04-14 13:27:58,250 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-14 13:27:58,250 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-14 13:27:58,251 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-14 13:27:58,254 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-14 13:27:58,256 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x70: DeviceObject
+2026-04-14 13:27:58,258 [INFO] app.core.device_manager: Added device 'Motor_Drive_VFD_1' (motor)
+2026-04-14 13:27:58,265 [INFO] app.ui.main_window: Loaded 2 saved device(s)
+2026-04-14 13:27:58,323 [DEBUG] qasync._windows._EventPoller: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2026-04-14 13:27:58,355 [DEBUG] qasync._windows._EventWorker: Thread started
+2026-04-14 13:29:30,667 [INFO] app.core.device_manager: Removed device 'Motor_Drive_VFD_1'
+2026-04-14 13:29:30,673 [INFO] app.core.config_manager: Deleted device config: configs\Motor_Drive_VFD_1.json
+2026-04-14 13:29:34,241 [INFO] app.core.device_manager: Removed device 'CustomSensor_1'
+2026-04-14 13:29:51,479 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-14 13:29:51,489 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-14 13:29:51,493 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-14 13:29:51,495 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-14 13:29:51,499 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x73: DeviceObject
+2026-04-14 13:29:51,505 [INFO] app.core.device_manager: Added device 'Digital_I/O_Module_1' (digital_io)
+2026-04-14 13:29:51,510 [ERROR] app.core.config_manager: Failed to save device 'Digital_I/O_Module_1': [Errno 2] No such file or directory: 'configs\\Digital_I/O_Module_1.json'
+2026-04-14 13:29:51,517 [INFO] app.ui.main_window: Device 'Digital_I/O_Module_1' added
+2026-04-14 13:29:57,478 [INFO] app.protocol.explicit: Explicit server listening on 192.168.1.18:44818
+2026-04-14 13:29:57,481 [INFO] app.devices.base_device: Device 'Digital_I/O_Module_1' started on 192.168.1.18:44818
+2026-04-14 13:47:18,309 [DEBUG] qasync._windows._EventPoller: Stopping worker thread...
+2026-04-14 13:47:18,347 [DEBUG] qasync._windows._EventWorker: Exiting thread
+2026-04-14 13:47:18,355 [DEBUG] qasync._windows._IocpProactor: Closing
+2026-04-14 13:47:25,661 [INFO] main: Starting EtherNet/IP Simulator
+2026-04-14 13:47:26,239 [DEBUG] asyncio: Using proactor: _IocpProactor
+2026-04-14 13:47:26,329 [INFO] app.api.rest_api: REST API started on http://0.0.0.0:8080/docs
+2026-04-14 13:47:27,736 [DEBUG] asyncio: Using proactor: IocpProactor
+2026-04-14 13:47:31,854 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-14 13:47:31,855 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-14 13:47:31,861 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-14 13:47:31,862 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-14 13:47:31,864 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x64: DeviceObject
+2026-04-14 13:47:31,865 [INFO] app.core.device_manager: Added device 'CustomSensor_1' (custom)
+2026-04-14 13:47:31,891 [INFO] app.ui.main_window: Loaded 1 saved device(s)
+2026-04-14 13:47:32,067 [DEBUG] qasync._windows._EventPoller: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2026-04-14 13:47:32,078 [DEBUG] qasync._windows._EventWorker: Thread started
+2026-04-14 13:48:12,627 [INFO] app.core.device_manager: Removed device 'CustomSensor_1'
+2026-04-14 13:48:26,577 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x01: IdentityObject
+2026-04-14 13:48:26,584 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x04: AssemblyObject
+2026-04-14 13:48:26,586 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x06: ConnectionManager
+2026-04-14 13:48:26,588 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0xF5: TCPIPInterfaceObject
+2026-04-14 13:48:26,593 [DEBUG] app.protocol.objects.message_router: Registered handler for class 0x70: DeviceObject
+2026-04-14 13:48:26,604 [INFO] app.core.device_manager: Added device 'Motor_Drive_VFD_1' (motor)
+2026-04-14 13:48:26,609 [INFO] app.core.config_manager: Saved device config: configs\Motor_Drive_VFD_1.json
+2026-04-14 13:48:26,624 [INFO] app.ui.main_window: Device 'Motor_Drive_VFD_1' added
+2026-04-14 13:48:46,289 [INFO] app.protocol.explicit: Explicit server listening on 192.168.1.18:44818
+2026-04-14 13:48:46,290 [INFO] app.devices.base_device: Device 'Motor_Drive_VFD_1' started on 192.168.1.18:44818
+2026-04-14 13:51:34,619 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[BaseProactorEventLoop._start_serving.<locals>.loop() at C:\Users\Lenovo1\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py:818, Task.task_wakeup()]>, <function IocpProactor.accept.<locals>.finish_accept at 0x000002A06F67E5F0>, 0, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:34,630 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.accept.<locals>.finish_accept at 0x000002A06F67E5F0>
+2026-04-14 13:51:34,667 [INFO] app.protocol.explicit: New connection from ('192.168.1.18', 64806)
+2026-04-14 13:51:36,493 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CC10>, 24, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:36,499 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CC10>
+2026-04-14 13:51:36,576 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E440>, 28, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:36,580 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E440>
+2026-04-14 13:51:36,608 [INFO] app.protocol.explicit: Register Session -> handle=0x000003E9 from ('192.168.1.18', 64806)
+2026-04-14 13:51:36,627 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CD30>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:36,629 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CD30>
+2026-04-14 13:51:36,641 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x02 inst=0x01>>
+2026-04-14 13:51:36,642 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:51:47,955 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E290>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:47,997 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E290>
+2026-04-14 13:51:48,027 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0xF5 inst=0x00>>
+2026-04-14 13:51:53,816 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E320>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:53,818 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E320>
+2026-04-14 13:51:53,832 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:51:53,834 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:51:53,836 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CC10>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:53,850 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CC10>
+2026-04-14 13:51:53,867 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:51:53,869 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:51:55,480 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E3B0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:55,485 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E3B0>
+2026-04-14 13:51:55,518 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x04 inst=0x00>>
+2026-04-14 13:51:55,524 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E7A0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:55,551 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E7A0>
+2026-04-14 13:51:55,577 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x04 inst=0x00>>
+2026-04-14 13:51:57,510 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CD30>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:57,514 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CD30>
+2026-04-14 13:51:57,545 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0xF6 inst=0x00>>
+2026-04-14 13:51:57,548 [WARNING] app.protocol.objects.message_router: No handler for class 0xF6
+2026-04-14 13:51:57,554 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CC10>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:57,573 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67CC10>
+2026-04-14 13:51:57,588 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0xF6 inst=0x00>>
+2026-04-14 13:51:57,590 [WARNING] app.protocol.objects.message_router: No handler for class 0xF6
+2026-04-14 13:51:58,911 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E680>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:58,916 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E680>
+2026-04-14 13:51:58,947 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0xF6 inst=0x01>>
+2026-04-14 13:51:58,950 [WARNING] app.protocol.objects.message_router: No handler for class 0xF6
+2026-04-14 13:51:58,956 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E830>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:51:58,974 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E830>
+2026-04-14 13:51:58,990 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0xF6 inst=0x01>>
+2026-04-14 13:51:58,994 [WARNING] app.protocol.objects.message_router: No handler for class 0xF6
+2026-04-14 13:52:01,326 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E8C0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:01,328 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E8C0>
+2026-04-14 13:52:01,342 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x00>>
+2026-04-14 13:52:02,337 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E950>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:02,341 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E950>
+2026-04-14 13:52:02,370 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:52:02,373 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:52:02,380 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E3B0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:02,405 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E3B0>
+2026-04-14 13:52:02,420 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:52:02,422 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:52:04,001 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E9E0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:04,004 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E9E0>
+2026-04-14 13:52:04,024 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x01>>
+2026-04-14 13:52:04,043 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EA70>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:04,045 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EA70>
+2026-04-14 13:52:04,057 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x01>>
+2026-04-14 13:52:05,614 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E830>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:05,618 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E830>
+2026-04-14 13:52:05,636 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x00>>
+2026-04-14 13:52:07,445 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E3B0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:07,458 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E3B0>
+2026-04-14 13:52:07,475 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:52:07,476 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:52:07,479 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E9E0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:07,491 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E9E0>
+2026-04-14 13:52:07,500 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:52:07,502 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:52:08,584 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB00>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:08,588 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB00>
+2026-04-14 13:52:08,604 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x01>>
+2026-04-14 13:52:08,606 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB90>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:08,624 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB90>
+2026-04-14 13:52:08,643 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x01>>
+2026-04-14 13:52:12,034 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EA70>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:12,048 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EA70>
+2026-04-14 13:52:12,062 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:52:12,064 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:52:12,066 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E9E0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:12,080 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E9E0>
+2026-04-14 13:52:12,095 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:52:12,098 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:52:13,377 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EC20>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:13,398 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EC20>
+2026-04-14 13:52:13,417 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x02 inst=0x01>>
+2026-04-14 13:52:13,420 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:52:13,422 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:13,438 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>
+2026-04-14 13:52:13,451 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x02 inst=0x01>>
+2026-04-14 13:52:13,453 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:52:18,563 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ED40>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:18,566 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ED40>
+2026-04-14 13:52:18,581 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x06 inst=0x00>>
+2026-04-14 13:52:18,585 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EDD0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:18,599 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EDD0>
+2026-04-14 13:52:18,611 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x06 inst=0x00>>
+2026-04-14 13:52:34,858 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB00>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:34,863 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB00>
+2026-04-14 13:52:34,887 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x00>>
+2026-04-14 13:52:43,539 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:43,544 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>
+2026-04-14 13:52:43,572 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x01>>
+2026-04-14 13:52:43,577 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ED40>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:43,606 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ED40>
+2026-04-14 13:52:43,632 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x01>>
+2026-04-14 13:52:50,871 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EDD0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:50,874 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EDD0>
+2026-04-14 13:52:50,890 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x70 inst=0x01>>
+2026-04-14 13:52:55,770 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB00>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:52:55,786 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB00>
+2026-04-14 13:52:55,799 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x00>>
+2026-04-14 13:53:04,075 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:53:04,090 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>
+2026-04-14 13:53:04,106 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0xF5 inst=0x00>>
+2026-04-14 13:53:09,039 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ED40>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:53:09,041 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ED40>
+2026-04-14 13:53:09,055 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0xF5 inst=0x01>>
+2026-04-14 13:53:09,062 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EDD0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:53:09,071 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EDD0>
+2026-04-14 13:53:09,085 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0xF5 inst=0x01>>
+2026-04-14 13:53:22,828 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB00>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:53:22,856 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EB00>
+2026-04-14 13:53:22,887 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x46 inst=0x00>>
+2026-04-14 13:53:22,889 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 13:53:22,891 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:53:22,904 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>
+2026-04-14 13:53:22,917 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x46 inst=0x00>>
+2026-04-14 13:53:22,918 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 13:53:32,916 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67e560> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EE60>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67E550>)]
+2026-04-14 13:53:32,918 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EE60>
+2026-04-14 13:53:32,928 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x47 inst=0x00>>
+2026-04-14 13:53:32,929 [WARNING] app.protocol.objects.message_router: No handler for class 0x47
+2026-04-14 13:53:32,930 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:32,939 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>
+2026-04-14 13:53:32,949 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x47 inst=0x00>>
+2026-04-14 13:53:32,951 [WARNING] app.protocol.objects.message_router: No handler for class 0x47
+2026-04-14 13:53:33,988 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EF80>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:33,994 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EF80>
+2026-04-14 13:53:34,046 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x04 inst=0x00>>
+2026-04-14 13:53:34,050 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F010>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:34,061 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F010>
+2026-04-14 13:53:34,074 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x04 inst=0x00>>
+2026-04-14 13:53:35,397 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E560>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:35,412 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67E560>
+2026-04-14 13:53:35,430 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x46 inst=0x00>>
+2026-04-14 13:53:35,434 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 13:53:35,435 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:35,449 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>
+2026-04-14 13:53:35,466 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x46 inst=0x00>>
+2026-04-14 13:53:35,468 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 13:53:42,629 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F0A0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:42,636 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F0A0>
+2026-04-14 13:53:42,665 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x01>>
+2026-04-14 13:53:42,670 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F130>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:42,695 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F130>
+2026-04-14 13:53:42,724 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x01>>
+2026-04-14 13:53:43,390 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EF80>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:43,436 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EF80>
+2026-04-14 13:53:43,474 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x00>>
+2026-04-14 13:53:43,743 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:43,748 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ECB0>
+2026-04-14 13:53:43,777 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x01 inst=0x00>>
+2026-04-14 13:53:44,169 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F0A0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:44,174 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F0A0>
+2026-04-14 13:53:44,201 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:53:44,204 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:53:44,208 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F130>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:44,239 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F130>
+2026-04-14 13:53:44,268 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x02 inst=0x00>>
+2026-04-14 13:53:44,270 [WARNING] app.protocol.objects.message_router: No handler for class 0x02
+2026-04-14 13:53:45,495 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F1C0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:45,499 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F1C0>
+2026-04-14 13:53:45,510 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x46 inst=0x00>>
+2026-04-14 13:53:45,512 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 13:53:45,515 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F250>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:45,529 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F250>
+2026-04-14 13:53:45,542 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x46 inst=0x00>>
+2026-04-14 13:53:45,544 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 13:53:53,744 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F2E0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:53,750 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F2E0>
+2026-04-14 13:53:53,786 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x46 inst=0x01>>
+2026-04-14 13:53:53,792 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 13:53:53,800 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F370>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:53:53,823 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F370>
+2026-04-14 13:53:53,835 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x46 inst=0x01>>
+2026-04-14 13:53:53,836 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 13:54:02,363 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F400>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 13:54:02,365 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F400>
+2026-04-14 13:54:02,378 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x46 inst=0x01>>
+2026-04-14 13:54:02,380 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 14:00:03,172 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F490>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:03,200 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F490>
+2026-04-14 14:00:03,232 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x46 inst=0x00>>
+2026-04-14 14:00:03,237 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 14:00:03,241 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F520>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:03,260 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F520>
+2026-04-14 14:00:03,271 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x46 inst=0x00>>
+2026-04-14 14:00:03,272 [WARNING] app.protocol.objects.message_router: No handler for class 0x46
+2026-04-14 14:00:04,964 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F5B0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:04,974 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F5B0>
+2026-04-14 14:00:04,984 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x47 inst=0x00>>
+2026-04-14 14:00:04,985 [WARNING] app.protocol.objects.message_router: No handler for class 0x47
+2026-04-14 14:00:04,988 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F640>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:05,000 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F640>
+2026-04-14 14:00:05,016 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x47 inst=0x00>>
+2026-04-14 14:00:05,019 [WARNING] app.protocol.objects.message_router: No handler for class 0x47
+2026-04-14 14:00:07,448 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F6D0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:07,452 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F6D0>
+2026-04-14 14:00:07,522 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0xF5 inst=0x00>>
+2026-04-14 14:00:20,360 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F760>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:20,387 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F760>
+2026-04-14 14:00:20,423 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x00>>
+2026-04-14 14:00:41,349 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EF80>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:41,376 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67EF80>
+2026-04-14 14:00:41,411 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:00:41,418 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F640>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:41,440 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F640>
+2026-04-14 14:00:41,468 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:00:49,518 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F6D0>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:00:49,523 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F6D0>
+2026-04-14 14:00:49,553 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:01:43,367 [INFO] app.protocol.explicit: Explicit server stopped
+2026-04-14 14:01:43,369 [INFO] app.devices.base_device: Device 'Motor_Drive_VFD_1' stopped
+2026-04-14 14:01:45,300 [INFO] app.protocol.explicit: Explicit server listening on 192.168.1.18:44818
+2026-04-14 14:01:45,305 [INFO] app.devices.base_device: Device 'Motor_Drive_VFD_1' started on 192.168.1.18:44818
+2026-04-14 14:01:58,825 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F760>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:01:58,827 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F760>
+2026-04-14 14:01:58,830 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x06 inst=0x00>>
+2026-04-14 14:01:58,832 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ce50> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FD90>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67CE40>)]
+2026-04-14 14:01:58,834 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FD90>
+2026-04-14 14:01:58,836 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x06 inst=0x00>>
+2026-04-14 14:02:02,300 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FE20>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:02:02,303 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FE20>
+2026-04-14 14:02:02,308 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:02:02,313 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ce50> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FEB0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67CE40>)]
+2026-04-14 14:02:02,317 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FEB0>
+2026-04-14 14:02:02,321 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:02:03,000 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ed40> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F760>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67ED30>)]
+2026-04-14 14:02:03,004 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67F760>
+2026-04-14 14:02:03,010 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:02:06,427 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ce50> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FD90>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67CE40>)]
+2026-04-14 14:02:06,432 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FD90>
+2026-04-14 14:02:06,436 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:02:06,442 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67fe20> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FEB0>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67FE10>)]
+2026-04-14 14:02:06,446 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FEB0>
+2026-04-14 14:02:06,452 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:02:32,203 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ce50> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ED40>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67CE40>)]
+2026-04-14 14:02:32,207 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67ED40>
+2026-04-14 14:02:32,213 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x70 inst=0x01>>
+2026-04-14 14:02:37,837 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67f760> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FD90>, 46, 0, <_overlapped.Overlapped object at 0x000002A06F67F750>)]
+2026-04-14 14:02:37,840 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FD90>
+2026-04-14 14:02:37,844 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attributes_All <CIPPath class=0x06 inst=0x00>>
+2026-04-14 14:02:37,848 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67ce50> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FE20>, 48, 0, <_overlapped.Overlapped object at 0x000002A06F67CE40>)]
+2026-04-14 14:02:37,851 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FE20>
+2026-04-14 14:02:37,856 [DEBUG] app.protocol.explicit: CIP request: <CIPReq svc=Get_Attribute_Single <CIPPath class=0x06 inst=0x00>>
+2026-04-14 14:02:39,763 [DEBUG] qasync._windows._EventWorker: Got events from poll: [(<_OverlappedFuture pending overlapped=<completed, 0x2a06f67f760> cb=[_ProactorReadPipeTransport._loop_reading()]>, <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FEB0>, 0, 0, <_overlapped.Overlapped object at 0x000002A06F67F750>)]
+2026-04-14 14:02:39,801 [DEBUG] qasync._QEventLoop: Invoking event callback <function IocpProactor.recv_into.<locals>.finish_recv at 0x000002A06F67FEB0>
+2026-04-14 14:02:39,802 [DEBUG] qasync._QEventLoop: Event callback failed
+Traceback (most recent call last):
+  File "C:\Users\Lenovo1\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 485, in finish_recv
+    return ov.getresult()
+OSError: [WinError 64] The specified network name is no longer available
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "d:\Personal Projects\Ethernet IP-Simulator\.venv\lib\site-packages\qasync\_windows.py", line 46, in _process_events
+    value = callback(transferred, key, ov)
+  File "C:\Users\Lenovo1\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 489, in finish_recv
+    raise ConnectionResetError(*exc.args)
+ConnectionResetError: [WinError 64] The specified network name is no longer available
+2026-04-14 14:02:39,836 [DEBUG] app.protocol.explicit: Connection reset by ('192.168.1.18', 64806)
+2026-04-14 14:02:39,838 [INFO] app.protocol.explicit: Connection closed: ('192.168.1.18', 64806)
+2026-04-14 14:02:40,977 [DEBUG] qasync._windows._EventPoller: Stopping worker thread...
+2026-04-14 14:02:40,989 [DEBUG] qasync._windows._EventWorker: Exiting thread
+2026-04-14 14:02:40,991 [DEBUG] qasync._windows._IocpProactor: Closing

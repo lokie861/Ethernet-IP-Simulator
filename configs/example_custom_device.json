@@ -1,0 +1,44 @@
+{
+  "device_name": "CustomSensor_1",
+  "device_type": "custom",
+  "ip_address": "192.168.1.200",
+  "port": 44818,
+  "vendor_id": "0x0001",
+  "product_code": "0x0001",
+  "revision": "1.0",
+  "serial_number": "0x00000001",
+  "product_name": "My Custom CIP Device",
+  "class_id": "0x64",
+  "instance_id": "0x01",
+  "attributes": [
+    {
+      "id": "0x01",
+      "name": "CustomValue",
+      "type": "INT",
+      "value": 100,
+      "access": "read-write",
+      "behavior": "static"
+    },
+    {
+      "id": "0x02",
+      "name": "SensorReading",
+      "type": "REAL",
+      "value": 23.5,
+      "access": "read-only",
+      "behavior": "random_walk",
+      "behavior_params": { "min": 20.0, "max": 30.0, "step": 0.1 }
+    },
+    {
+      "id": "0x03",
+      "name": "EnableFlag",
+      "type": "BOOL",
+      "value": 1,
+      "access": "read-write",
+      "behavior": "static"
+    }
+  ],
+  "assembly": {
+    "input":  { "instance": "0x64", "size": 6 },
+    "output": { "instance": "0xC8", "size": 2 }
+  }
+}

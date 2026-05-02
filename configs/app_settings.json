@@ -1,0 +1,9 @@
+{
+  "theme": "dark",
+  "auto_start": false,
+  "api_enabled": true,
+  "api_port": 8080,
+  "log_level": "INFO",
+  "selected_interface": "Wi-Fi 4",
+  "window_geometry": "01d9d0cb00030000fffffffffffffff80000055600000300000000080000001f00000453000002da00000000020000000556000000000000001700000555000002ff"
+}

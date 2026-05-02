@@ -1,0 +1,78 @@
+/* ── EtherNet/IP Simulator – Light Theme ── */
+
+QMainWindow, QDialog, QWidget {
+    background-color: #F4F6F9;
+    color: #1A1A2E;
+    font-family: "Segoe UI", "Ubuntu", sans-serif;
+    font-size: 13px;
+}
+
+#sidebar { background-color: #E8ECF0; border-right: 1px solid #C8D0DC; }
+
+QFrame#card, QGroupBox {
+    background-color: #FFFFFF;
+    border: 1px solid #C8D0DC;
+    border-radius: 6px;
+    padding: 6px;
+}
+QGroupBox::title { color: #0078B8; subcontrol-origin: margin; left: 8px; padding: 0 4px; }
+
+QToolBar { background-color: #E8ECF0; border-bottom: 1px solid #C8D0DC; }
+
+QToolButton { background: transparent; color: #1A1A2E; border: none; border-radius: 4px; padding: 4px 8px; }
+QToolButton:hover { background-color: #D0D8E4; }
+
+QPushButton {
+    background-color: #FFFFFF;
+    color: #1A1A2E;
+    border: 1px solid #C8D0DC;
+    border-radius: 4px;
+    padding: 5px 14px;
+}
+QPushButton:hover { background-color: #0078B8; color: #FFF; border-color: #0078B8; }
+
+QLineEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+    background-color: #FFFFFF;
+    color: #1A1A2E;
+    border: 1px solid #C8D0DC;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+QLineEdit:focus, QSpinBox:focus, QComboBox:focus { border-color: #0078B8; }
+
+QTableWidget, QTableView {
+    background-color: #FFFFFF;
+    alternate-background-color: #F4F6F9;
+    gridline-color: #C8D0DC;
+    border: 1px solid #C8D0DC;
+    color: #1A1A2E;
+    selection-background-color: #0078B8;
+    selection-color: #FFF;
+}
+QHeaderView::section {
+    background-color: #E8ECF0;
+    color: #5A6A7A;
+    border: none;
+    border-right: 1px solid #C8D0DC;
+    border-bottom: 1px solid #C8D0DC;
+    padding: 4px 8px;
+    font-weight: bold;
+}
+
+QListWidget { background-color: #E8ECF0; border: none; }
+QListWidget::item { padding: 6px 8px; border-bottom: 1px solid #D0D8E4; }
+QListWidget::item:selected { background-color: #0078B8; color: #FFF; }
+
+QTabBar::tab { background-color: #E8ECF0; color: #5A6A7A; border: 1px solid #C8D0DC; border-bottom: none; border-radius: 4px 4px 0 0; padding: 6px 16px; }
+QTabBar::tab:selected { background-color: #FFFFFF; color: #0078B8; }
+
+QPlainTextEdit {
+    background-color: #FAFAFA;
+    color: #1A5C1A;
+    font-family: "Consolas", monospace;
+    font-size: 12px;
+    border: 1px solid #C8D0DC;
+}
+
+QStatusBar { background-color: #E8ECF0; color: #5A6A7A; border-top: 1px solid #C8D0DC; }
+QToolTip { background-color: #FFFFFF; color: #1A1A2E; border: 1px solid #0078B8; padding: 4px 8px; }

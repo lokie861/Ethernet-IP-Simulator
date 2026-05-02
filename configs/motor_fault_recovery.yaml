@@ -1,0 +1,34 @@
+scenario: "Motor Fault Recovery Test"
+description: >
+  Starts a motor drive, runs it at 900 RPM, injects a disconnect fault,
+  waits for recovery, then asserts the device is back online.
+steps:
+  - at: 0s
+    action: start_device
+    device: Motor_Drive_1
+
+  - at: 2s
+    action: set_attribute
+    device: Motor_Drive_1
+    attribute_id: "0x07"
+    value: 900.0
+
+  - at: 3s
+    action: set_attribute
+    device: Motor_Drive_1
+    attribute_id: "0x08"
+    value: 1
+
+  - at: 5s
+    action: inject_fault
+    device: Motor_Drive_1
+    fault: disconnect
+
+  - at: 8s
+    action: recover
+    device: Motor_Drive_1
+
+  - at: 10s
+    action: assert_status
+    device: Motor_Drive_1
+    expected: online
